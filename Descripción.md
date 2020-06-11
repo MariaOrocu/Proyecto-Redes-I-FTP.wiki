@@ -8,5 +8,5 @@ Para poder llevar a cabo este proyecto se hará uso de sockets los cuales permit
 
 Crear un servidor FTP con una interfaz amigable, que se ejecute de manera continua, admita la petición de varios usuarios y les permita el almacenamiento de archivos de manera independiente mediante el uso de sockets en Java.
 
-Desarrollar un cliente FTP con la función de envío y recepción de archivos al servidor. Y la opción de acceso a la carpeta de cada usuario a través de la interfaz de la cliente desarrollada en Java. 
+Desarrollar un cliente FTP con la función de envío y recepción de archivos al servidor. Y la opción de acceso a la carpeta de cada usuario a través de la interfaz del cliente desarrollada en Java con la finalidad de tener un respaldo de la información. 
 
