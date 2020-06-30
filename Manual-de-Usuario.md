@@ -16,7 +16,10 @@
 
 9. Subir a servidor: si selecciona esta opción se le mostrará una ventana con las diferentes carpetas y archivos, para que pueda seleccionar el archivo que desea subir.
 
+![](https://github.com/MariaOrocu/Proyecto-Redes-I-FTP/blob/master/bubles.PNG)
+
 10. En la ruta señalada se encuentra cada carpeta con todos los archivos que se han transferido.
 
 11. Desde el servidor, se selecciona el usuario al que se desea transferir los datos y el archivo a enviar. 
 Resultando de manera exitosa, cada carpeta cuenta con los archivos transferidos por cada usuario o servidor.  
+
