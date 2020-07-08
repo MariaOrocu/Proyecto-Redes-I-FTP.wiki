@@ -1,6 +1,7 @@
 Una vez clonado el proyecto procedemos a ejecutarlo para poder hacer uso de sus funcionalidades de acuerdo a los siguientes pasos:
 
 1. Correr el servidor FTP.
+
 ![Captura de pantalla (445)](https://user-images.githubusercontent.com/28690419/86885939-5a9ae100-c0b3-11ea-876a-6cac567bb550.png)
 
 ![Captura de pantalla (446)](https://user-images.githubusercontent.com/28690419/86885950-5e2e6800-c0b3-11ea-9c85-bad55171f156.png)
@@ -43,7 +44,7 @@ Este se subirá a la carpeta creada para cada usuario.
 10. Seguidamente se mostrará una ventana en la que se muestra la opción de elegir al usuario al que se desea enviar la información y la opción de elegir el archivo a enviar.
 ![Captura de pantalla (458)](https://user-images.githubusercontent.com/28690419/86888452-6d171980-c0b7-11ea-811d-ca99331a4a19.png)
 
-11. Una vez seleccionado el usuario al que se desea transferir el archivo, se debe dar presionar el botón de Subir a Usuario para elegir dentro del servidor el archivo a enviar
+11. Una vez seleccionado el usuario al que se desea transferir el archivo, se debe dar presionar el botón de Subir a Usuario para elegir dentro del servidor el archivo a enviar.
 ![Captura de pantalla (457)](https://user-images.githubusercontent.com/28690419/86888467-73a59100-c0b7-11ea-8b0a-58c5517fee39.png)
  
 ![Captura de pantalla (460)](https://user-images.githubusercontent.com/28690419/86889032-558c6080-c0b8-11ea-93ed-28c840208a4a.png)
