@@ -6,6 +6,7 @@ Una vez clonado el proyecto procedemos a ejecutarlo para poder hacer uso de sus 
 ![Captura de pantalla (446)](https://user-images.githubusercontent.com/28690419/86885950-5e2e6800-c0b3-11ea-9c85-bad55171f156.png)
 
 2. Correr el cliente FTP.
+
 ![Captura de pantalla (448)](https://user-images.githubusercontent.com/28690419/86886169-abaad500-c0b3-11ea-8645-ef5857f1215f.png) 
 
 3. Al ejecutar el cliente es necesario presionar el botón de registrarse e ingresar un nombre de usuario y contraseña.
