@@ -1,23 +1,27 @@
-1. Contar con un IDE para poder ejecutar el proyecto.
+Una vez clonado el proyecto procedemos a ejecutarlo para poder hacer uso de sus funcionalidades de acuerdo a los siguientes pasos:
 
-2. Abrir el proyecto llamado en el IDE seleccionado.
+1. Correr el servidor FTP.
 
-3. Correr el servidor FTP.
 
-4. Correr el cliente FTP. 
+2. Correr el cliente FTP. 
 
-5. Registrarse con un nombre de usuario y contraseña en el cliente.
+3. Al ejecutar el cliente es necesario presionar el botón de registrarse e ingresar un nombre de usuario y contraseña.
+![Captura de pantalla (441)](https://user-images.githubusercontent.com/28690419/86867533-34b01500-c090-11ea-9b43-86428270e1da.png)
 
-6. Ingresar con el nombre de usuario y contraseña registrados anteriormente. 
+![Captura de pantalla (442)](https://user-images.githubusercontent.com/28690419/86867551-3ed21380-c090-11ea-9088-710b2f8d64d5.png)
 
-7. Seguidamente se mostrará una ventana en la que se muestra la ruta de la carpeta creada para almacenar los archivos. En esta ventana se observarán también las opciones de subir un archivo y subir a servidor.
+4. Ingresar con el nombre de usuario y contraseña registrados anteriormente. 
+![Captura de pantalla (443)](https://user-images.githubusercontent.com/28690419/86867777-aab47c00-c090-11ea-8a42-d7a10741b7c5.png)
 
-8. Subir archivo: si selecciona esta opción se le mostrará una ventana con las diferentes carpetas y archivos, para que pueda seleccionar el archivo que desea subir. Este se subirá a la carpeta creada para cada usuario. 
+5. Seguidamente se mostrará una ventana en la que se muestra la ruta de la carpeta creada para almacenar los archivos. En esta ventana se observarán también las opciones de subir un archivo y subir a servidor.
+![Captura de pantalla (444)](https://user-images.githubusercontent.com/28690419/86867863-d0da1c00-c090-11ea-8cd7-06b81a6be956.png)
 
-9. Subir a servidor: si selecciona esta opción se le mostrará una ventana con las diferentes carpetas y archivos, para que pueda seleccionar el archivo que desea subir.
+6. Subir archivo: si selecciona esta opción se le mostrará una ventana con las diferentes carpetas y archivos, para que pueda seleccionar el archivo que desea subir. Este se subirá a la carpeta creada para cada usuario. 
 
-10. En la ruta señalada se encuentra cada carpeta con todos los archivos que se han transferido.
+7. Subir a servidor: si selecciona esta opción se le mostrará una ventana con las diferentes carpetas y archivos, para que pueda seleccionar el archivo que desea subir.
 
-11. Desde el servidor, se selecciona el usuario al que se desea transferir los datos y el archivo a enviar. 
+8. En la ruta señalada se encuentra cada carpeta con todos los archivos que se han transferido.
+
+9. Desde el servidor, se selecciona el usuario al que se desea transferir los datos y el archivo a enviar. 
 Resultando de manera exitosa, cada carpeta cuenta con los archivos transferidos por cada usuario o servidor.  
 
