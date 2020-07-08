@@ -23,6 +23,7 @@ Una vez clonado el proyecto procedemos a ejecutarlo para poder hacer uso de sus 
 ![Captura de pantalla (449)](https://user-images.githubusercontent.com/28690419/86886718-a8fcaf80-c0b4-11ea-8e9a-051e408c1a88.png)
 
 Este se subirá a la carpeta creada para cada usuario.
+
 ![Captura de pantalla (450)](https://user-images.githubusercontent.com/28690419/86886728-ac903680-c0b4-11ea-8ba2-e2dc4dcdc845.png)
 
 7. Subir a servidor: si selecciona esta opción se le mostrará una ventana con las diferentes carpetas y archivos, para que pueda seleccionar el archivo que desea subir.
@@ -44,5 +45,7 @@ Este se subirá a la carpeta creada para cada usuario.
 11. Una vez seleccionado el usuario al que se desea transferir el archivo, se debe dar presionar el botón de Subir a Usuario para elegir dentro del servidor el archivo a enviar
 ![Captura de pantalla (457)](https://user-images.githubusercontent.com/28690419/86888467-73a59100-c0b7-11ea-8b0a-58c5517fee39.png)
  
+![Captura de pantalla (460)](https://user-images.githubusercontent.com/28690419/86889032-558c6080-c0b8-11ea-93ed-28c840208a4a.png)
+
 Resultando de manera exitosa, cada carpeta cuenta con los archivos transferidos por cada usuario o servidor.  
 
